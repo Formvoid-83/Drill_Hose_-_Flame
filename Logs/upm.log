@@ -1,0 +1,133 @@
+[2026-06-21T01:44:13.254Z][INFO] Command-line: /home/guillermo/Unity/Hub/Editor/6000.5.0f1/Editor/Data/Resources/PackageManager/Server/UnityPackageManager server -s 59378 --ipc-path /tmp/Unity-Upm-59378.sock -l 2 --log-file /home/guillermo/Unity_Projects/Drill_Hose_Flame/Logs/upm.log
+[2026-06-21T01:44:13.301Z][INFO] IPC server started (IPC path=/tmp/Unity-Upm-59378.sock).
+[2026-06-21T01:44:13.301Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-59378.
+[2026-06-21T01:44:15.123Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-06-21T01:44:15.131Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-06-21T01:44:15.161Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-arm64"
+}
+[2026-06-21T01:44:15.395Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T01:44:15.412Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T01:44:15.536Z][INFO] Downloading package [com.unity.package-manager.metadata-6000.5@0.0.43] from registry 'https://packages.unity.com'
+[2026-06-21T01:44:15.717Z][INFO] project:list-packages --> 200 (323 ms)
+[2026-06-21T01:44:16.257Z][INFO] Finished downloading package [com.unity.package-manager.metadata-6000.5@0.0.43] from registry 'https://packages.unity.com' (size: 11.4 kB, time: 720ms)
+[2026-06-21T01:44:18.263Z][INFO] project:list-packages --> 200 (2851 ms)
+[2026-06-21T01:44:19.084Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T01:44:19.085Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T01:44:19.086Z][INFO] project:update-dependencies <-- Request received
+params: {}
+[2026-06-21T01:44:19.121Z][INFO] config:project:get-registries --> 200 (37 ms)
+[2026-06-21T01:44:20.361Z][INFO] project:list-packages --> 200 (1276 ms)
+[2026-06-21T01:44:35.926Z][INFO] project:add-dependency --> 200 (20804 ms)
+[2026-06-21T01:44:37.072Z][INFO] project:add-dependency --> 200 (21941 ms)
+[2026-06-21T01:44:38.228Z][INFO] project:add-dependency --> 200 (23068 ms)
+[2026-06-21T01:44:38.239Z][INFO] project:update-dependencies --> 200 (19153 ms)
+[2026-06-21T01:44:38.283Z][INFO] project:resolve-packages <-- Request received
+params: {}
+[2026-06-21T01:44:44.077Z][WARN] Requested version [4.9.3] for package [com.unity.searcher] overridden by minimum version [4.9.4].
+[2026-06-21T01:44:44.077Z][WARN] Requested version [1.8.14] for package [com.unity.burst] overridden by minimum version [1.8.29].
+[2026-06-21T01:44:44.077Z][WARN] Requested version [3.2.0] for package [com.unity.test-framework.performance] overridden by minimum version [3.5.0].
+[2026-06-21T01:44:44.079Z][INFO] project:resolve-packages --> 200 (5796 ms)
+[2026-06-21T01:45:48.629Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.toolchain.linux-x86_64-linux"
+}
+[2026-06-21T01:45:48.640Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-x86_64"
+}
+[2026-06-21T01:45:48.652Z][INFO] project:add-dependency <-- Request received
+params: {
+  "packageId": "com.unity.sdk.linux-arm64"
+}
+[2026-06-21T01:45:48.894Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T01:45:48.943Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T01:45:49.330Z][INFO] project:list-packages --> 200 (436 ms)
+[2026-06-21T01:45:49.425Z][INFO] project:list-packages --> 200 (482 ms)
+[2026-06-21T01:45:49.870Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T01:45:50.139Z][INFO] project:list-packages --> 200 (269 ms)
+[2026-06-21T01:45:50.205Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-21T01:45:50.210Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-06-21T01:45:51.454Z][INFO] project:add-dependency --> 200 (2825 ms)
+[2026-06-21T01:45:51.757Z][INFO] project:add-dependency --> 200 (3117 ms)
+[2026-06-21T01:45:52.005Z][INFO] project:add-dependency --> 200 (3353 ms)
+[2026-06-21T01:46:42.919Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-21T01:46:43.368Z][INFO] project:list-packages --> 200 (453 ms)
+[2026-06-21T01:46:56.728Z][INFO] packages:get-all-packageinfo <-- Request received
+params: {}
+[2026-06-21T01:46:56.744Z][INFO] packages:get-all-packageinfo <-- Request received
+params: {}
+[2026-06-21T01:47:00.525Z][INFO] packages:get-all-packageinfo --> 200 (3781 ms)
+[2026-06-21T01:47:00.735Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.addressables@2.9.1"
+}
+[2026-06-21T01:47:00.746Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.ads.ios-support@1.0.1"
+}
+[2026-06-21T01:47:00.760Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.learn.iet-framework@5.0.4"
+}
+[2026-06-21T01:47:00.767Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.learn.iet-framework.authoring@1.5.4"
+}
+[2026-06-21T01:47:00.778Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.scriptablebuildpipeline@2.6.1"
+}
+[2026-06-21T01:47:00.792Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.moderation@1.0.2"
+}
+[2026-06-21T01:47:00.802Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.multiplayer@2.1.3"
+}
+[2026-06-21T01:47:00.815Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.management@4.5.4"
+}
+[2026-06-21T01:47:00.900Z][INFO] packages:get-packageinfo --> 200 (154 ms)
+[2026-06-21T01:47:00.902Z][INFO] packages:get-packageinfo --> 200 (142 ms)
+[2026-06-21T01:47:00.908Z][INFO] packages:get-packageinfo --> 200 (173 ms)
+[2026-06-21T01:47:00.914Z][INFO] packages:get-packageinfo --> 200 (112 ms)
+[2026-06-21T01:47:00.915Z][INFO] packages:get-packageinfo --> 200 (123 ms)
+[2026-06-21T01:47:00.918Z][INFO] packages:get-packageinfo --> 200 (151 ms)
+[2026-06-21T01:47:00.921Z][INFO] packages:get-packageinfo --> 200 (143 ms)
+[2026-06-21T01:47:00.926Z][INFO] packages:get-packageinfo --> 200 (111 ms)
+[2026-06-21T01:47:00.959Z][INFO] packages:get-all-packageinfo --> 200 (4231 ms)
+[2026-06-21T01:47:01.072Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.probuilder@6.0.9"
+}
+[2026-06-21T01:47:01.082Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.friends@1.1.1"
+}
+[2026-06-21T01:47:01.093Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.splines@2.8.4"
+}
+[2026-06-21T01:47:01.130Z][INFO] packages:get-packageinfo --> 200 (48 ms)
+[2026-06-21T01:47:01.135Z][INFO] packages:get-packageinfo --> 200 (63 ms)
+[2026-06-21T01:47:01.140Z][INFO] packages:get-packageinfo --> 200 (46 ms)
+[2026-06-21T02:52:16.897Z][INFO] Received shutdown request (SIGINT), shutting down Unity Package Manager
