@@ -1,4 +1,5 @@
 using System;
+using System.Threading;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -10,7 +11,7 @@ public class InputManager_SO : ScriptableObject {
 
     public event Action OnJump;
     public event Action<Vector2> OnMove;
-    public event Action OnInventory;
+    public event Action OnSpin;
     
 
     void OnEnable()
@@ -20,18 +21,16 @@ public class InputManager_SO : ScriptableObject {
         myControls.Player.Move.performed += Move;
         myControls.Player.Move.canceled += Move;
         myControls.Player.Jump.started += Jump;
+        myControls.Player.Jump.started += Spin;
     }
 
-    private void Inventory(InputAction.CallbackContext context)
-    {
-        OnInventory?.Invoke();
-    }
 
     void OnDisable()
     {
         myControls.Player.Move.performed -= Move;
         myControls.Player.Move.canceled -= Move;
         myControls.Player.Jump.started -= Jump;
+        myControls.Player.Jump.started -= Spin;
         myControls.Player.Disable();
     }
     private void Move(InputAction.CallbackContext ctx)
@@ -44,6 +43,10 @@ public class InputManager_SO : ScriptableObject {
     {
         //Debug.Log("SALTANDO");
         OnJump?.Invoke();
+    }
+    private void Spin(InputAction.CallbackContext ctx)
+    {
+        OnSpin?.Invoke();
     }
 
 }
